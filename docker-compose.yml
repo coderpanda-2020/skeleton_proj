@@ -1,0 +1,11 @@
+# docker-compose.yml
+
+services:
+  api:
+    build: .
+    container_name: sample-python-api
+    ports:
+      - "8000:8000"
+    environment:
+      ENVIRONMENT: local
+    restart: unless-stopped
